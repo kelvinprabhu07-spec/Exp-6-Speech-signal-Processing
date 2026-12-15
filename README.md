@@ -2,10 +2,12 @@
 
 AIM:
 To perform and verify speech recognition using SCILAB.
+
+
 APPARATUS REQUIRED:
 PC installed with SCILAB.
 PROGRAM:
-~~~
+~~~py
 # Speech Recognition using Google Colab
 
 !pip install SpeechRecognition
